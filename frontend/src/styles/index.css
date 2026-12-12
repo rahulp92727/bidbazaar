@@ -1,0 +1,105 @@
+:root {
+  /* BidBazaar palette: deep navy + electric amber + lime */
+  --navy-950: #000f2c;
+  --navy-900: #001a4d;
+  --navy-800: #00246c;
+  --navy-700: #0b3a9c;
+  --amber: #ffb800;
+  --amber-600: #e6a500;
+  --lime: #b6f23b;
+  --coral: #ff5a5f;
+
+  --cream: #f5f3ec;
+  --ink: #0b1530;
+  --muted: #5d6885;
+  --line: #e3e0d6;
+
+  /* aliases used by shared components */
+  --primary: var(--navy-800);
+  --primary-hover: var(--navy-700);
+  --primary-soft: #e6ecfb;
+  --bg-page: var(--cream);
+  --surface: #ffffff;
+  --text-main: var(--ink);
+  --text-muted: var(--muted);
+  --border: var(--line);
+  --danger: #d92d3a;
+  --danger-bg: #fdeced;
+  --danger-border: #f6c0c4;
+  --success: #12803c;
+  --success-bg: #e8f7ee;
+  --success-border: #b7e6c8;
+  --shadow-sm: 0 1px 2px rgba(11, 21, 48, 0.06);
+  --shadow-md: 0 8px 24px -8px rgba(0, 36, 108, 0.25);
+  --shadow-lg: 0 24px 48px -16px rgba(0, 17, 60, 0.35);
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-head: 'Sora', 'Inter', system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-head);
+  letter-spacing: -0.02em;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--amber);
+  color: var(--navy-950);
+}
